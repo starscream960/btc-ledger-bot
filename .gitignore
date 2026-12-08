@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build & TypeScript outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Logs & diagnostics
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Coverage & test artifacts
+coverage/
+.nyc_output/
+
+# Environment & local secrets / credentials
+.env
+.env.*
+!.env.example
+wallet.json
+*.keypair.json
+
+# Submission bundles & temporary archives
+*.tar.gz
+*.tgz
+
+# Caches & temp files
+.cache/
+.eslintcache
+tmp/
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
